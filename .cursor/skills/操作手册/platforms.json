@@ -1,0 +1,12 @@
+{
+  "platforms": [
+    {
+      "name": "汽车OTA管理平台",
+      "url": "https://lingcheng-web.abupdate.com/login",
+      "account": "zhangchangchun",
+      "password": "abup@2025",
+      "role": "管理员",
+      "notes": "备注说明"
+    }
+  ]
+}
